@@ -63,6 +63,7 @@ toc:
 <div class="cv-section">
   <h3>🏆 Awards & Honors</h3>
   <ul>
+    <li><strong>Baosteel Outstanding Student Special Prize</strong> (National; 25 students nationwide) (2026.11)</li>
     <li><strong>HUST Merit Student Model</strong> (三好学生标兵, 2025–2026 academic year; HUST's highest undergraduate honor, 20 recipients annually) (2026.10)</li>
     <li><strong>National Scholarship of China</strong> (2025–2026 academic year) (2026.09)</li>
     <li><strong>HUST University Merit Student</strong> (校三好学生, 2025–2026 academic year) (2026.09)</li>
