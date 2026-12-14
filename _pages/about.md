@@ -29,7 +29,7 @@ latest_posts:
   limit: 3
 ---
 
-Hi, I'm **Jayce Xu** (徐晟杰). I am a **fourth-year undergraduate** in Software Engineering at Huazhong University of Science and Technology. In **Fall 2027**, I will join the **[BIRTH Lab](https://birthlab.github.io/)** (Lab for Brain Imaging Research at Tsinghua), School of Biomedical Engineering, Tsinghua University, as a **PhD student**, advised by **Prof. Qiyuan Tian**. I currently intern in the **Antibody Design Group, Foundational Algorithms Department at BioMap (百图生科)**, and previously interned as an **AI drug-discovery algorithm researcher at Baidu PaddlePaddle (Helix Team)**. I was awarded the **National Scholarship of China** for both the **2024–2025** and **2025–2026** academic years, the **Baosteel Outstanding Student Special Prize (National)** (Nov 2026; 25 students nationwide), the **HUST Youth May 4th Medal (2026)**, and the **HUST Merit Student Model** (三好学生标兵, 2026), HUST's highest undergraduate honor, 20 recipients annually. I have been actively engaged in **AI for Science and Medicine** research, focusing on:
+Hi, I'm **Jayce Xu** (徐晟杰). I am a **fourth-year undergraduate** in Software Engineering at Huazhong University of Science and Technology. In **Fall 2027**, I will join the **[BIRTH Lab](https://birthlab.github.io/)** (Lab for Brain Imaging Research at Tsinghua), School of Biomedical Engineering, Tsinghua University, as a **PhD student**, advised by **Prof. Qiyuan Tian**. I currently work as an **algorithm intern at Deep Cell (Beijing) Technology (深度细胞)**, on **antibody and cyclic-peptide de novo design** and **drug-design pipelines**, and previously interned in the **Antibody Design Group, Foundational Algorithms Department at BioMap (百图生科)** and as an **AI drug-discovery algorithm researcher at Baidu PaddlePaddle (Helix Team)**. I was awarded the **National Scholarship of China** for both the **2024–2025** and **2025–2026** academic years, the **Baosteel Outstanding Student Special Prize (National)** (Nov 2026; 25 students nationwide), the **HUST Youth May 4th Medal (2026)**, and the **HUST Merit Student Model** (三好学生标兵, 2026), HUST's highest undergraduate honor, 20 recipients annually. I have been actively engaged in **AI for Science and Medicine** research, focusing on:
 
 - AI drug discovery
 - Multi-agent systems
@@ -56,7 +56,8 @@ If you work on AI for science/medicine or model security, I would be glad to con
 
 ## Work Experience
 
-- **BioMap (百图生科)** — Algorithm Intern, Antibody Design Group, Foundational Algorithms Dept. (Jun 2026–Present)
+-   **Deep Cell (Beijing) Technology (深度细胞)** — Algorithm Intern (Oct 2026–Present) Antibody and cyclic-peptide de novo design algorithms; drug-design pipeline design
+- **BioMap (百图生科)** — Algorithm Intern, Antibody Design Group, Foundational Algorithms Dept. (Jun 2026–Oct 2026)
   Antibody design algorithms in the Foundational Algorithms Department
 - **VLR Lab**, Huazhong University of Science and Technology — Group Lead, **Drug Repurposing** (Dec 2023–Jun 2025)
   Research on **applying multi‑agent systems and graph neural networks to drug repurposing**

@@ -89,9 +89,14 @@ toc:
     </thead>
     <tbody>
       <tr>
+        <td>深度细胞（北京）科技有限公司</td>
+        <td>算法实习生</td>
+        <td>2026.10–至今</td>
+      </tr>
+      <tr>
         <td>百图生科（BioMap）</td>
         <td>基础算法部 · 抗体设计组 · 算法实习生</td>
-        <td>2026.6–至今</td>
+        <td>2026.6–2026.10</td>
       </tr>
       <tr>
         <td>Datawhale团队</td>

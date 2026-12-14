@@ -90,9 +90,14 @@ toc:
     </thead>
     <tbody>
       <tr>
+        <td>Deep Cell (Beijing) Technology (深度细胞)</td>
+        <td>Algorithm Intern</td>
+        <td>2026.10–Present</td>
+      </tr>
+      <tr>
         <td>BioMap (百图生科)</td>
         <td>Algorithm Intern, Antibody Design Group, Foundational Algorithms Dept.</td>
-        <td>2026.6–Present</td>
+        <td>2026.6–2026.10</td>
       </tr>
       <tr>
         <td>Datawhale Team</td>
