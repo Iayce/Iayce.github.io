@@ -89,7 +89,7 @@ toc:
     </thead>
     <tbody>
       <tr>
-        <td>深度细胞（北京）科技有限公司</td>
+        <td>深度细胞（IterMIX）</td>
         <td>算法实习生</td>
         <td>2026.10–至今</td>
       </tr>

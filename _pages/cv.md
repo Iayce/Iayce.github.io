@@ -90,7 +90,7 @@ toc:
     </thead>
     <tbody>
       <tr>
-        <td>Deep Cell (Beijing) Technology (深度细胞)</td>
+        <td>IterMIX (深度细胞)</td>
         <td>Algorithm Intern</td>
         <td>2026.10–Present</td>
       </tr>
